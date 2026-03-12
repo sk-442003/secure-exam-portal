@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+  <div id="toast-container"></div>
+
+  <div class="dashboard-container">
+    <div class="dashboard-header">
+      <div>
+        <h1 style="margin-bottom: 4px;">Admin Portal</h1>
+        <p>Live Invigilation & Analytics</p>
+      </div>
+      <div style="display: flex; gap: 1rem;">
+        <button onclick="window.location.href='/leaderboard'"
+          style="width: auto; padding: 10px 20px; background: rgba(255,255,255,0.1); border: 1px solid var(--border);">
+          <i class="fa-solid fa-ranking-star" style="margin-right: 8px;"></i> Global Leaderboard
+        </button>
+        <button onclick="logout()" style="width: auto; padding: 10px 20px; background: var(--danger);">
+          <i class="fa-solid fa-right-from-bracket" style="margin-right: 8px;"></i> Logout
+        </button>
+      </div>
+    </div>
+
+    <div class="dashboard-grid" style="grid-template-columns: 1fr 1fr;">
+      <div class="dashboard-card">
+        <h2><i class="fa-solid fa-chart-pie" style="color: var(--warning);"></i> Violation Distribution</h2>
+        <canvas id="violationChart" style="max-height: 250px; margin-top: 1rem;"></canvas>
+      </div>
+
+      <div class="dashboard-card">
+        <h2><i class="fa-solid fa-chart-column" style="color: var(--accent);"></i> Score Distribution</h2>
+        <canvas id="scoreChart" style="max-height: 250px; margin-top: 1rem;"></canvas>
+      </div>
+    </div>
+
+    <div class="dashboard-grid" style="margin-top: 2rem;">
+      <div class="dashboard-card" style="padding: 0; overflow: hidden;">
+        <h2 style="padding: 1.5rem; border-bottom: 1px solid var(--border); margin: 0;">
+          <i class="fa-solid fa-users" style="color: var(--accent);"></i> Live Candidates
+        </h2>
+        <div style="padding: 1rem; overflow-x: auto; max-height: 300px; overflow-y: auto;">
+          <table class="styled-table" id="studentTable">
+            <thead>
+              <tr>
+                <th>Username</th>
+                <th>IP Address</th>
+                <th>Start Time</th>
+                <th>Status</th>
+                <th>Score</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Data populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="dashboard-card" style="padding: 0; overflow: hidden;">
+        <h2 style="padding: 1.5rem; border-bottom: 1px solid var(--border); margin: 0;">
+          <i class="fa-solid fa-triangle-exclamation" style="color: var(--danger);"></i> Violation Logs
+        </h2>
+        <div style="padding: 1rem; overflow-x: auto; max-height: 300px; overflow-y: auto;">
+          <table class="styled-table" id="logTable">
+            <thead>
+              <tr>
+                <th>Time</th>
+                <th>Username</th>
+                <th>Event</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Data populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- User Management Section -->
+    <div class="dashboard-grid" style="grid-template-columns: 1fr; margin-top: 2rem;">
+      <div class="dashboard-card" style="padding: 0; overflow: hidden;">
+        <h2
+          style="padding: 1.5rem; border-bottom: 1px solid var(--border); margin: 0; display: flex; justify-content: space-between;">
+          <span><i class="fa-solid fa-users-gear" style="color: var(--accent);"></i> User Management</span>
+          <button onclick="document.getElementById('addUserModal').classList.add('active')"
+            style="width: auto; padding: 8px 16px; background: var(--success); font-size: 0.9rem;">
+            <i class="fa-solid fa-plus"></i> Add User
+          </button>
+        </h2>
+        <div style="padding: 1rem; overflow-x: auto; max-height: 300px; overflow-y: auto;">
+          <table class="styled-table" id="usersTable">
+            <thead>
+              <tr>
+                <th>Username</th>
+                <th>Role</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Data populated by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Add User Modal -->
+  <div class="modal-overlay" id="addUserModal">
+    <div class="modal-content" style="text-align: left;">
+      <i class="fa-solid fa-user-plus modal-icon"
+        style="color: var(--success); font-size: 2rem; display: block; text-align: center;"></i>
+      <h3 class="modal-title" style="color: var(--text-main); text-align: center; margin-bottom: 1.5rem;">Add New User
+      </h3>
+
+      <form id="addUserForm">
+        <div class="form-group">
+          <label>Username</label>
+          <input type="text" id="newUsername" placeholder="e.g. STU-005" required>
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="text" id="newPassword" placeholder="Strong Password" required>
+        </div>
+        <div class="form-group">
+          <label>Role</label>
+          <select id="newRole"
+            style="width: 100%; padding: 14px 16px; background: rgba(15, 23, 42, 0.6); border: 1px solid var(--border); border-radius: 8px; color: var(--text-main); font-size: 1rem;">
+            <option value="student">Student</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+        <div style="display: flex; gap: 1rem; margin-top: 2rem;">
+          <button type="button" onclick="document.getElementById('addUserModal').classList.remove('active')"
+            style="background: rgba(255,255,255,0.1); border: 1px solid var(--border);">Cancel</button>
+          <button type="submit" style="background: var(--success);">Save User</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Edit User Modal -->
+  <div class="modal-overlay" id="editUserModal">
+    <div class="modal-content" style="text-align: left;">
+      <i class="fa-solid fa-user-pen modal-icon"
+        style="color: var(--warning); font-size: 2rem; display: block; text-align: center;"></i>
+      <h3 class="modal-title" style="color: var(--text-main); text-align: center; margin-bottom: 1.5rem;">Edit User
+      </h3>
+
+      <form id="editUserForm">
+        <div class="form-group">
+          <label>Username</label>
+          <input type="text" id="editUsername" disabled style="opacity: 0.7;">
+        </div>
+        <div class="form-group">
+          <label>New Password (Optional)</label>
+          <input type="text" id="editPassword" placeholder="Leave blank to keep current">
+        </div>
+        <div class="form-group">
+          <label>Role</label>
+          <select id="editRole"
+            style="width: 100%; padding: 14px 16px; background: rgba(15, 23, 42, 0.6); border: 1px solid var(--border); border-radius: 8px; color: var(--text-main); font-size: 1rem;">
+            <option value="student">Student</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+        <div style="display: flex; gap: 1rem; margin-top: 2rem;">
+          <button type="button" onclick="document.getElementById('editUserModal').classList.remove('active')"
+            style="background: rgba(255,255,255,0.1); border: 1px solid var(--border);">Cancel</button>
+          <button type="submit" style="background: var(--warning);">Update User</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/admin_dashboard.js') }}"></script>
+
+  <script>
+    function logout() {
+      localStorage.clear();
+      window.location.href = "/";
+    }
+  </script>
+
+</body>
+
+</html>

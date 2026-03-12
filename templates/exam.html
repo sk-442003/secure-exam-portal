@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure Exam Session</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <div class="exam-header">
+    <div>
+      <h2 style="margin: 0; font-size: 1.25rem;">Secure Exam Session</h2>
+      <div style="font-size: 0.8125rem; color: var(--text-muted); margin-top: 4px;">
+        <i class="fa-solid fa-lock" style="color: var(--success); margin-right: 4px;"></i> Secured Environment Live
+      </div>
+    </div>
+    <div class="timer" id="timer">
+      <i class="fa-regular fa-clock"></i> <span>--:--</span>
+    </div>
+  </div>
+
+  <div class="exam-container">
+    <form id="examForm"></form>
+
+    <div style="display: flex; justify-content: flex-end; margin-top: 32px; margin-bottom: 64px;">
+      <button id="submitBtn" style="width: auto; padding: 16px 32px; font-size: 1.125rem;">
+        Submit Assessment <i class="fa-solid fa-paper-plane" style="margin-left: 8px;"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Custom Warning Modal -->
+  <div class="modal-overlay" id="warningModal">
+    <div class="modal-content">
+      <i class="fa-solid fa-circle-exclamation modal-icon"></i>
+      <h3 class="modal-title">Security Violation</h3>
+      <p class="modal-text" id="warningReason">A prohibited action was detected.</p>
+      <button id="dismissWarningBtn"
+        style="background: rgba(255,255,255,0.1); border: 1px solid var(--border);">Acknowledge</button>
+    </div>
+  </div>
+
+  <!-- Terminal Modal -->
+  <div class="modal-overlay" id="terminalModal">
+    <div class="modal-content" style="border-color: var(--danger);">
+      <i class="fa-solid fa-triangle-exclamation modal-icon"></i>
+      <h3 class="modal-title">Exam Terminated</h3>
+      <p class="modal-text">Maximum violations reached. Your exam is being automatically submitted.</p>
+    </div>
+  </div>
+
+  <!-- Start Exam Interactive Overlay -->
+  <div class="modal-overlay active" id="startOverlay" style="background: rgba(15, 23, 42, 0.95); z-index: 2000;">
+    <div class="modal-content" style="border-color: var(--accent);">
+      <i class="fa-solid fa-desktop modal-icon" style="color: var(--accent);"></i>
+      <h3 class="modal-title" style="color: var(--text-main);">Secure Environment</h3>
+      <p class="modal-text">To begin your exam, your session will be locked to Fullscreen. Do not exit, switch tabs, or
+        minimize the browser window.</p>
+      <button id="realStartBtn">
+        Enter Secure Mode <i class="fa-solid fa-lock" style="margin-left: 8px;"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Force Fullscreen Overlay (Displayed if ESC is pressed) -->
+  <div class="modal-overlay" id="forceFullscreenOverlay" style="background: rgba(15, 23, 42, 0.95); z-index: 3000;">
+    <div class="modal-content" style="border-color: var(--danger);">
+      <i class="fa-solid fa-compress modal-icon" style="color: var(--danger);"></i>
+      <h3 class="modal-title" style="color: var(--danger);">Fullscreen Required</h3>
+      <p class="modal-text">You have exited fullscreen mode. The exam is paused and your screen is blurred. You must return to fullscreen to continue.</p>
+      <button id="recoverFullscreenBtn" style="background: var(--danger);">
+        Return to Fullscreen <i class="fa-solid fa-expand" style="margin-left: 8px;"></i>
+      </button>
+    </div>
+  </div>
+
+  <script src="/static/js/exam.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+[
+  {
+    "username": "admin",
+    "password": "password",
+    "role": "admin"
+  },
+  {
+    "username": "STU-002",
+    "password": "password",
+    "role": "student"
+  },
+  {
+    "username": "STU-003",
+    "password": "password",
+    "role": "student"
+  },
+  {
+    "username": "STU-999",
+    "password": "password",
+    "role": "student"
+  },
+  {
+    "username": "vig",
+    "password": "vig",
+    "role": "student"
+  },
+  {
+    "username": "TEST-ADMIN",
+    "password": "testpassword",
+    "role": "student"
+  },
+  {
+    "username": "STU-001",
+    "password": "password123",
+    "role": "student"
+  },
+  {
+    "username": "aaa",
+    "password": "aaa",
+    "role": "admin"
+  },
+  {
+    "username": "v",
+    "password": "v",
+    "role": "student"
+  }
+]

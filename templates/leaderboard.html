@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Leaderboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container" style="max-width: 900px;">
+        <div class="dashboard-header" style="justify-content: center; text-align: center;">
+            <div>
+                <h1 style="font-size: 2.5rem; margin-bottom: 0px;"><i class="fa-solid fa-trophy"
+                        style="color: var(--warning); margin-right: 12px;"></i> Global Leaderboard</h1>
+                <p>Performance rankings based on High Score & Time Completion</p>
+            </div>
+        </div>
+
+        <div id="podiumContainer"
+            style="display: flex; justify-content: center; gap: 1rem; margin-top: 2rem; align-items: flex-end; min-height: 250px;">
+            <!-- Top 3 boxes injected by JS -->
+        </div>
+
+        <div class="dashboard-card" style="margin-top: 2rem;">
+            <h3 style="margin-bottom: 1rem; border-bottom: 1px solid var(--border); padding-bottom: 0.5rem;">Global
+                Rankings</h3>
+            <table class="styled-table" id="leaderboardTable">
+                <thead>
+                    <tr>
+                        <th style="text-align: center; width: 80px;">Rank</th>
+                        <th>Candidate ID</th>
+                        <th style="text-align: center;">Score</th>
+                        <th style="text-align: right;">Time Elapsed</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Data populated by JS -->
+                </tbody>
+            </table>
+        </div>
+
+        <div style="text-align: center; margin-top: 2rem;">
+            <button onclick="goBack()"
+                style="background: rgba(255,255,255,0.1); width: auto; padding: 12px 24px; border: 1px solid var(--border);">
+                <i class="fa-solid fa-arrow-left"></i> Return to Portal
+            </button>
+        </div>
+    </div>
+
+    <script src="/static/js/leaderboard.js"></script>
+
+</body>
+
+</html>

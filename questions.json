@@ -1,0 +1,1202 @@
+[
+  {
+    "id": 1,
+    "question": "What does HTTP stand for?",
+    "options": [
+      "HyperText Transfer Protocol",
+      "HyperText Transmission Protocol",
+      "HyperText Transfer Package",
+      "HyperTransfer Text Protocol"
+    ],
+    "answer": "HyperText Transfer Protocol",
+    "topic": "Networks"
+  },
+  {
+    "id": 2,
+    "question": "Which layer is not in the OSI model?",
+    "options": [
+      "Internet Layer",
+      "Network Layer",
+      "Physical Layer",
+      "Presentation Layer"
+    ],
+    "answer": "Internet Layer",
+    "topic": "Networks"
+  },
+  {
+    "id": 3,
+    "question": "What is the standard port for HTTPS?",
+    "options": [
+      "443",
+      "80",
+      "8080",
+      "22"
+    ],
+    "answer": "443",
+    "topic": "Networks"
+  },
+  {
+    "id": 4,
+    "question": "What does DNS do?",
+    "options": [
+      "Translates domain names to IPs",
+      "Encrypts network traffic",
+      "Assigns IPs to devices",
+      "Routes packets"
+    ],
+    "answer": "Translates domain names to IPs",
+    "topic": "Networks"
+  },
+  {
+    "id": 5,
+    "question": "Which protocol is connectionless?",
+    "options": [
+      "UDP",
+      "TCP",
+      "FTP",
+      "SSH"
+    ],
+    "answer": "UDP",
+    "topic": "Networks"
+  },
+  {
+    "id": 6,
+    "question": "What is an IPv4 address length?",
+    "options": [
+      "32 bits",
+      "64 bits",
+      "128 bits",
+      "16 bits"
+    ],
+    "answer": "32 bits",
+    "topic": "Networks"
+  },
+  {
+    "id": 7,
+    "question": "What does a router do?",
+    "options": [
+      "Forwards data packets between networks",
+      "Connects devices in a LAN",
+      "Assigns IP addresses",
+      "Translates domains"
+    ],
+    "answer": "Forwards data packets between networks",
+    "topic": "Networks"
+  },
+  {
+    "id": 8,
+    "question": "Which is a loopback IP?",
+    "options": [
+      "127.0.0.1",
+      "192.168.1.1",
+      "10.0.0.1",
+      "255.255.255.0"
+    ],
+    "answer": "127.0.0.1",
+    "topic": "Networks"
+  },
+  {
+    "id": 9,
+    "question": "What does NAT stand for?",
+    "options": [
+      "Network Address Translation",
+      "Node Allocation Table",
+      "Network Allocation Translation",
+      "Node Address Timing"
+    ],
+    "answer": "Network Address Translation",
+    "topic": "Networks"
+  },
+  {
+    "id": 10,
+    "question": "Which protocol resolves IPs to MAC addresses?",
+    "options": [
+      "ARP",
+      "DNS",
+      "DHCP",
+      "ICMP"
+    ],
+    "answer": "ARP",
+    "topic": "Networks"
+  },
+  {
+    "id": 11,
+    "question": "What does SQL stand for?",
+    "options": [
+      "Structured Query Language",
+      "Standard Query Language",
+      "Simple Query Logic",
+      "System Query Language"
+    ],
+    "answer": "Structured Query Language",
+    "topic": "Databases"
+  },
+  {
+    "id": 12,
+    "question": "Which is a NoSQL database?",
+    "options": [
+      "MongoDB",
+      "PostgreSQL",
+      "MySQL",
+      "Oracle"
+    ],
+    "answer": "MongoDB",
+    "topic": "Databases"
+  },
+  {
+    "id": 13,
+    "question": "What does ACID stand for?",
+    "options": [
+      "Atomicity, Consistency, Isolation, Durability",
+      "Accuracy, Consistency, Isolation, Dependency",
+      "Atomicity, Concurrency, Isolation, Durability",
+      "Action, Consistency, Indexing, Data"
+    ],
+    "answer": "Atomicity, Consistency, Isolation, Durability",
+    "topic": "Databases"
+  },
+  {
+    "id": 14,
+    "question": "What command removes all records but keeps structure?",
+    "options": [
+      "TRUNCATE",
+      "DROP",
+      "DELETE",
+      "REMOVE"
+    ],
+    "answer": "TRUNCATE",
+    "topic": "Databases"
+  },
+  {
+    "id": 15,
+    "question": "Which term defines a unique identifier in a table?",
+    "options": [
+      "Primary Key",
+      "Foreign Key",
+      "Unique Key",
+      "Index"
+    ],
+    "answer": "Primary Key",
+    "topic": "Databases"
+  },
+  {
+    "id": 16,
+    "question": "What prevents data redundancy?",
+    "options": [
+      "Normalization",
+      "Indexing",
+      "Hashing",
+      "Sharding"
+    ],
+    "answer": "Normalization",
+    "topic": "Databases"
+  },
+  {
+    "id": 17,
+    "question": "Which SQL clause is used to filter records?",
+    "options": [
+      "WHERE",
+      "FILTER",
+      "SELECT",
+      "HAVING"
+    ],
+    "answer": "WHERE",
+    "topic": "Databases"
+  },
+  {
+    "id": 18,
+    "question": "What is used to speed up queries?",
+    "options": [
+      "Indexes",
+      "Triggers",
+      "Views",
+      "Constraints"
+    ],
+    "answer": "Indexes",
+    "topic": "Databases"
+  },
+  {
+    "id": 19,
+    "question": "Which join returns all rows from the left table?",
+    "options": [
+      "LEFT JOIN",
+      "INNER JOIN",
+      "RIGHT JOIN",
+      "FULL JOIN"
+    ],
+    "answer": "LEFT JOIN",
+    "topic": "Databases"
+  },
+  {
+    "id": 20,
+    "question": "What does DDL stand for?",
+    "options": [
+      "Data Definition Language",
+      "Data Manipulation Language",
+      "Data Design Language",
+      "Database Design Logic"
+    ],
+    "answer": "Data Definition Language",
+    "topic": "Databases"
+  },
+  {
+    "id": 21,
+    "question": "What is a pure function in FP?",
+    "options": [
+      "Returns same output for same input with no side effects",
+      "A function with no variables",
+      "A function that returns void",
+      "A function inside a class"
+    ],
+    "answer": "Returns same output for same input with no side effects",
+    "topic": "Programming"
+  },
+  {
+    "id": 22,
+    "question": "Which of these is a statically typed language?",
+    "options": [
+      "Java",
+      "Python",
+      "JavaScript",
+      "Ruby"
+    ],
+    "answer": "Java",
+    "topic": "Programming"
+  },
+  {
+    "id": 23,
+    "question": "What does OOP stand for?",
+    "options": [
+      "Object-Oriented Programming",
+      "Object-Oriented Parsing",
+      "Origin-Oriented Programming",
+      "Object-Objective Programming"
+    ],
+    "answer": "Object-Oriented Programming",
+    "topic": "Programming"
+  },
+  {
+    "id": 24,
+    "question": "What is Polymorphism?",
+    "options": [
+      "Ability to take many forms",
+      "Hiding implementation details",
+      "Creating objects",
+      "Binding data to functions"
+    ],
+    "answer": "Ability to take many forms",
+    "topic": "Programming"
+  },
+  {
+    "id": 25,
+    "question": "Which is NOT a principle of OOP?",
+    "options": [
+      "Compilation",
+      "Encapsulation",
+      "Inheritance",
+      "Polymorphism"
+    ],
+    "answer": "Compilation",
+    "topic": "Programming"
+  },
+  {
+    "id": 26,
+    "question": "In Python, what is used to define a block of code?",
+    "options": [
+      "Indentation",
+      "Curly Braces {}",
+      "Parentheses ()",
+      "Square Brackets []"
+    ],
+    "answer": "Indentation",
+    "topic": "Programming"
+  },
+  {
+    "id": 27,
+    "question": "What is a closure in JS?",
+    "options": [
+      "A function with access to its outer scope",
+      "A specific way to close the browser",
+      "An anonymous function",
+      "A self-invoking script"
+    ],
+    "answer": "A function with access to its outer scope",
+    "topic": "Programming"
+  },
+  {
+    "id": 28,
+    "question": "What does 'NaN' stand for?",
+    "options": [
+      "Not a Number",
+      "Null and Null",
+      "Number and Null",
+      "None and Null"
+    ],
+    "answer": "Not a Number",
+    "topic": "Programming"
+  },
+  {
+    "id": 29,
+    "question": "Which operator compares value and type in JS?",
+    "options": [
+      "===",
+      "==",
+      "=",
+      "!=="
+    ],
+    "answer": "===",
+    "topic": "Programming"
+  },
+  {
+    "id": 30,
+    "question": "What defines a constant in Python?",
+    "options": [
+      "Conventionally uppercase names",
+      "The const keyword",
+      "The final keyword",
+      "#define macro"
+    ],
+    "answer": "Conventionally uppercase names",
+    "topic": "Programming"
+  },
+  {
+    "id": 31,
+    "question": "Which DS uses LIFO?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Array",
+      "Linked List"
+    ],
+    "answer": "Stack",
+    "topic": "Data Structures"
+  },
+  {
+    "id": 32,
+    "question": "Which DS uses FIFO?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Tree",
+      "Graph"
+    ],
+    "answer": "Queue",
+    "topic": "Data Structures"
+  },
+  {
+    "id": 33,
+    "question": "What is the time complexity of Binary Search?",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n^2)",
+      "O(1)"
+    ],
+    "answer": "O(log n)",
+    "topic": "Data Structures"
+  },
+  {
+    "id": 34,
+    "question": "Which sorting algorithm has worst case O(n^2)?",
+    "options": [
+      "Quick Sort",
+      "Merge Sort",
+      "Heap Sort",
+      "Radix Sort"
+    ],
+    "answer": "Quick Sort",
+    "topic": "Data Structures"
+  },
+  {
+    "id": 35,
+    "question": "What is a node in a Linked List?",
+    "options": [
+      "Data + Pointer to next",
+      "Only Data",
+      "Only Pointer",
+      "Array of elements"
+    ],
+    "answer": "Data + Pointer to next",
+    "topic": "Data Structures"
+  },
+  {
+    "id": 36,
+    "question": "Which structure prevents duplicate values?",
+    "options": [
+      "Set",
+      "Array",
+      "List",
+      "Queue"
+    ],
+    "answer": "Set",
+    "topic": "Data Structures"
+  },
+  {
+    "id": 37,
+    "question": "What structure is used for traversing a Graph?",
+    "options": [
+      "Queue/Stack",
+      "Tree",
+      "Hash Map",
+      "Array"
+    ],
+    "answer": "Queue/Stack",
+    "topic": "Data Structures"
+  },
+  {
+    "id": 38,
+    "question": "Which tree type places smaller values to the left?",
+    "options": [
+      "Binary Search Tree",
+      "AVL Tree",
+      "Heap",
+      "B-Tree"
+    ],
+    "answer": "Binary Search Tree",
+    "topic": "Data Structures"
+  },
+  {
+    "id": 39,
+    "question": "What is the time complexity to access an Array element by index?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n^2)"
+    ],
+    "answer": "O(1)",
+    "topic": "Data Structures"
+  },
+  {
+    "id": 40,
+    "question": "What solves the collision problem in Hash Maps?",
+    "options": [
+      "Chaining/Probing",
+      "Sorting",
+      "Reversing",
+      "Deleting"
+    ],
+    "answer": "Chaining/Probing",
+    "topic": "Data Structures"
+  },
+  {
+    "id": 41,
+    "question": "What is the core of an OS?",
+    "options": [
+      "Kernel",
+      "Shell",
+      "GUI",
+      "Command Line"
+    ],
+    "answer": "Kernel",
+    "topic": "Operating Systems"
+  },
+  {
+    "id": 42,
+    "question": "What prevents a cycle of waiting processes?",
+    "options": [
+      "Deadlock Avoidance",
+      "Paging",
+      "Scheduling",
+      "Context Switching"
+    ],
+    "answer": "Deadlock Avoidance",
+    "topic": "Operating Systems"
+  },
+  {
+    "id": 43,
+    "question": "Which is NOT a CPU scheduling algorithm?",
+    "options": [
+      "Hashing",
+      "Round Robin",
+      "SJF",
+      "FCFS"
+    ],
+    "answer": "Hashing",
+    "topic": "Operating Systems"
+  },
+  {
+    "id": 44,
+    "question": "What translates virtual addresses to physical?",
+    "options": [
+      "MMU",
+      "ALU",
+      "CPU",
+      "RAM"
+    ],
+    "answer": "MMU",
+    "topic": "Operating Systems"
+  },
+  {
+    "id": 45,
+    "question": "What is thrashing?",
+    "options": [
+      "Excessive paging activity",
+      "CPU overheating",
+      "Fast execution",
+      "Disk formatting"
+    ],
+    "answer": "Excessive paging activity",
+    "topic": "Operating Systems"
+  },
+  {
+    "id": 46,
+    "question": "What command creates a directory in Linux?",
+    "options": [
+      "mkdir",
+      "md",
+      "createdir",
+      "newdir"
+    ],
+    "answer": "mkdir",
+    "topic": "Operating Systems"
+  },
+  {
+    "id": 47,
+    "question": "Which state means a process is waiting for CPU?",
+    "options": [
+      "Ready",
+      "Running",
+      "Waiting",
+      "Terminated"
+    ],
+    "answer": "Ready",
+    "topic": "Operating Systems"
+  },
+  {
+    "id": 48,
+    "question": "What is a thread?",
+    "options": [
+      "Lightweight process",
+      "Hardware component",
+      "OS kernel",
+      "Memory partition"
+    ],
+    "answer": "Lightweight process",
+    "topic": "Operating Systems"
+  },
+  {
+    "id": 49,
+    "question": "What is a race condition?",
+    "options": [
+      "Multiple threads access shared data concurrently",
+      "Fast execution",
+      "CPU caching data",
+      "Disk scheduling"
+    ],
+    "answer": "Multiple threads access shared data concurrently",
+    "topic": "Operating Systems"
+  },
+  {
+    "id": 50,
+    "question": "What does CLI stand for?",
+    "options": [
+      "Command Line Interface",
+      "Common Language Interface",
+      "Computer Line Interface",
+      "Command Logic Interface"
+    ],
+    "answer": "Command Line Interface",
+    "topic": "Operating Systems"
+  },
+  {
+    "id": 51,
+    "question": "Variation #51: What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "HyperLinks and Text Manager",
+      "Home Tool Markup Language",
+      "HyperTool Markup Logic"
+    ],
+    "answer": "HyperText Markup Language",
+    "topic": "General Web"
+  },
+  {
+    "id": 52,
+    "question": "Variation #52: What does CSS stand for?",
+    "options": [
+      "Cascading Style Sheets",
+      "Creative Style System",
+      "Computer Style Sheets",
+      "Colorful Style Sheets"
+    ],
+    "answer": "Cascading Style Sheets",
+    "topic": "General Web"
+  },
+  {
+    "id": 53,
+    "question": "Variation #53: Which tag creates a hyperlink in HTML?",
+    "options": [
+      "<a>",
+      "<link>",
+      "<href>",
+      "<url>"
+    ],
+    "answer": "<a>",
+    "topic": "General Web"
+  },
+  {
+    "id": 54,
+    "question": "Variation #54: How do you add a comment in Python?",
+    "options": [
+      "# This is a comment",
+      "// This is a comment",
+      "<!-- This is a comment -->",
+      "/* This is a comment */"
+    ],
+    "answer": "# This is a comment",
+    "topic": "General Web"
+  },
+  {
+    "id": 55,
+    "question": "Variation #55: Which company developed JavaScript?",
+    "options": [
+      "Netscape",
+      "Microsoft",
+      "Google",
+      "Apple"
+    ],
+    "answer": "Netscape",
+    "topic": "General Web"
+  },
+  {
+    "id": 56,
+    "question": "Variation #56: What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "HyperLinks and Text Manager",
+      "Home Tool Markup Language",
+      "HyperTool Markup Logic"
+    ],
+    "answer": "HyperText Markup Language",
+    "topic": "General Web"
+  },
+  {
+    "id": 57,
+    "question": "Variation #57: What does CSS stand for?",
+    "options": [
+      "Cascading Style Sheets",
+      "Creative Style System",
+      "Computer Style Sheets",
+      "Colorful Style Sheets"
+    ],
+    "answer": "Cascading Style Sheets",
+    "topic": "General Web"
+  },
+  {
+    "id": 58,
+    "question": "Variation #58: Which tag creates a hyperlink in HTML?",
+    "options": [
+      "<a>",
+      "<link>",
+      "<href>",
+      "<url>"
+    ],
+    "answer": "<a>",
+    "topic": "General Web"
+  },
+  {
+    "id": 59,
+    "question": "Variation #59: How do you add a comment in Python?",
+    "options": [
+      "# This is a comment",
+      "// This is a comment",
+      "<!-- This is a comment -->",
+      "/* This is a comment */"
+    ],
+    "answer": "# This is a comment",
+    "topic": "General Web"
+  },
+  {
+    "id": 60,
+    "question": "Variation #60: Which company developed JavaScript?",
+    "options": [
+      "Netscape",
+      "Microsoft",
+      "Google",
+      "Apple"
+    ],
+    "answer": "Netscape",
+    "topic": "General Web"
+  },
+  {
+    "id": 61,
+    "question": "Variation #61: What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "HyperLinks and Text Manager",
+      "Home Tool Markup Language",
+      "HyperTool Markup Logic"
+    ],
+    "answer": "HyperText Markup Language",
+    "topic": "General Web"
+  },
+  {
+    "id": 62,
+    "question": "Variation #62: What does CSS stand for?",
+    "options": [
+      "Cascading Style Sheets",
+      "Creative Style System",
+      "Computer Style Sheets",
+      "Colorful Style Sheets"
+    ],
+    "answer": "Cascading Style Sheets",
+    "topic": "General Web"
+  },
+  {
+    "id": 63,
+    "question": "Variation #63: Which tag creates a hyperlink in HTML?",
+    "options": [
+      "<a>",
+      "<link>",
+      "<href>",
+      "<url>"
+    ],
+    "answer": "<a>",
+    "topic": "General Web"
+  },
+  {
+    "id": 64,
+    "question": "Variation #64: How do you add a comment in Python?",
+    "options": [
+      "# This is a comment",
+      "// This is a comment",
+      "<!-- This is a comment -->",
+      "/* This is a comment */"
+    ],
+    "answer": "# This is a comment",
+    "topic": "General Web"
+  },
+  {
+    "id": 65,
+    "question": "Variation #65: Which company developed JavaScript?",
+    "options": [
+      "Netscape",
+      "Microsoft",
+      "Google",
+      "Apple"
+    ],
+    "answer": "Netscape",
+    "topic": "General Web"
+  },
+  {
+    "id": 66,
+    "question": "Variation #66: What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "HyperLinks and Text Manager",
+      "Home Tool Markup Language",
+      "HyperTool Markup Logic"
+    ],
+    "answer": "HyperText Markup Language",
+    "topic": "General Web"
+  },
+  {
+    "id": 67,
+    "question": "Variation #67: What does CSS stand for?",
+    "options": [
+      "Cascading Style Sheets",
+      "Creative Style System",
+      "Computer Style Sheets",
+      "Colorful Style Sheets"
+    ],
+    "answer": "Cascading Style Sheets",
+    "topic": "General Web"
+  },
+  {
+    "id": 68,
+    "question": "Variation #68: Which tag creates a hyperlink in HTML?",
+    "options": [
+      "<a>",
+      "<link>",
+      "<href>",
+      "<url>"
+    ],
+    "answer": "<a>",
+    "topic": "General Web"
+  },
+  {
+    "id": 69,
+    "question": "Variation #69: How do you add a comment in Python?",
+    "options": [
+      "# This is a comment",
+      "// This is a comment",
+      "<!-- This is a comment -->",
+      "/* This is a comment */"
+    ],
+    "answer": "# This is a comment",
+    "topic": "General Web"
+  },
+  {
+    "id": 70,
+    "question": "Variation #70: Which company developed JavaScript?",
+    "options": [
+      "Netscape",
+      "Microsoft",
+      "Google",
+      "Apple"
+    ],
+    "answer": "Netscape",
+    "topic": "General Web"
+  },
+  {
+    "id": 71,
+    "question": "Variation #71: What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "HyperLinks and Text Manager",
+      "Home Tool Markup Language",
+      "HyperTool Markup Logic"
+    ],
+    "answer": "HyperText Markup Language",
+    "topic": "General Web"
+  },
+  {
+    "id": 72,
+    "question": "Variation #72: What does CSS stand for?",
+    "options": [
+      "Cascading Style Sheets",
+      "Creative Style System",
+      "Computer Style Sheets",
+      "Colorful Style Sheets"
+    ],
+    "answer": "Cascading Style Sheets",
+    "topic": "General Web"
+  },
+  {
+    "id": 73,
+    "question": "Variation #73: Which tag creates a hyperlink in HTML?",
+    "options": [
+      "<a>",
+      "<link>",
+      "<href>",
+      "<url>"
+    ],
+    "answer": "<a>",
+    "topic": "General Web"
+  },
+  {
+    "id": 74,
+    "question": "Variation #74: How do you add a comment in Python?",
+    "options": [
+      "# This is a comment",
+      "// This is a comment",
+      "<!-- This is a comment -->",
+      "/* This is a comment */"
+    ],
+    "answer": "# This is a comment",
+    "topic": "General Web"
+  },
+  {
+    "id": 75,
+    "question": "Variation #75: Which company developed JavaScript?",
+    "options": [
+      "Netscape",
+      "Microsoft",
+      "Google",
+      "Apple"
+    ],
+    "answer": "Netscape",
+    "topic": "General Web"
+  },
+  {
+    "id": 76,
+    "question": "Variation #76: What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "HyperLinks and Text Manager",
+      "Home Tool Markup Language",
+      "HyperTool Markup Logic"
+    ],
+    "answer": "HyperText Markup Language",
+    "topic": "General Web"
+  },
+  {
+    "id": 77,
+    "question": "Variation #77: What does CSS stand for?",
+    "options": [
+      "Cascading Style Sheets",
+      "Creative Style System",
+      "Computer Style Sheets",
+      "Colorful Style Sheets"
+    ],
+    "answer": "Cascading Style Sheets",
+    "topic": "General Web"
+  },
+  {
+    "id": 78,
+    "question": "Variation #78: Which tag creates a hyperlink in HTML?",
+    "options": [
+      "<a>",
+      "<link>",
+      "<href>",
+      "<url>"
+    ],
+    "answer": "<a>",
+    "topic": "General Web"
+  },
+  {
+    "id": 79,
+    "question": "Variation #79: How do you add a comment in Python?",
+    "options": [
+      "# This is a comment",
+      "// This is a comment",
+      "<!-- This is a comment -->",
+      "/* This is a comment */"
+    ],
+    "answer": "# This is a comment",
+    "topic": "General Web"
+  },
+  {
+    "id": 80,
+    "question": "Variation #80: Which company developed JavaScript?",
+    "options": [
+      "Netscape",
+      "Microsoft",
+      "Google",
+      "Apple"
+    ],
+    "answer": "Netscape",
+    "topic": "General Web"
+  },
+  {
+    "id": 81,
+    "question": "Variation #81: What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "HyperLinks and Text Manager",
+      "Home Tool Markup Language",
+      "HyperTool Markup Logic"
+    ],
+    "answer": "HyperText Markup Language",
+    "topic": "General Web"
+  },
+  {
+    "id": 82,
+    "question": "Variation #82: What does CSS stand for?",
+    "options": [
+      "Cascading Style Sheets",
+      "Creative Style System",
+      "Computer Style Sheets",
+      "Colorful Style Sheets"
+    ],
+    "answer": "Cascading Style Sheets",
+    "topic": "General Web"
+  },
+  {
+    "id": 83,
+    "question": "Variation #83: Which tag creates a hyperlink in HTML?",
+    "options": [
+      "<a>",
+      "<link>",
+      "<href>",
+      "<url>"
+    ],
+    "answer": "<a>",
+    "topic": "General Web"
+  },
+  {
+    "id": 84,
+    "question": "Variation #84: How do you add a comment in Python?",
+    "options": [
+      "# This is a comment",
+      "// This is a comment",
+      "<!-- This is a comment -->",
+      "/* This is a comment */"
+    ],
+    "answer": "# This is a comment",
+    "topic": "General Web"
+  },
+  {
+    "id": 85,
+    "question": "Variation #85: Which company developed JavaScript?",
+    "options": [
+      "Netscape",
+      "Microsoft",
+      "Google",
+      "Apple"
+    ],
+    "answer": "Netscape",
+    "topic": "General Web"
+  },
+  {
+    "id": 86,
+    "question": "Variation #86: What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "HyperLinks and Text Manager",
+      "Home Tool Markup Language",
+      "HyperTool Markup Logic"
+    ],
+    "answer": "HyperText Markup Language",
+    "topic": "General Web"
+  },
+  {
+    "id": 87,
+    "question": "Variation #87: What does CSS stand for?",
+    "options": [
+      "Cascading Style Sheets",
+      "Creative Style System",
+      "Computer Style Sheets",
+      "Colorful Style Sheets"
+    ],
+    "answer": "Cascading Style Sheets",
+    "topic": "General Web"
+  },
+  {
+    "id": 88,
+    "question": "Variation #88: Which tag creates a hyperlink in HTML?",
+    "options": [
+      "<a>",
+      "<link>",
+      "<href>",
+      "<url>"
+    ],
+    "answer": "<a>",
+    "topic": "General Web"
+  },
+  {
+    "id": 89,
+    "question": "Variation #89: How do you add a comment in Python?",
+    "options": [
+      "# This is a comment",
+      "// This is a comment",
+      "<!-- This is a comment -->",
+      "/* This is a comment */"
+    ],
+    "answer": "# This is a comment",
+    "topic": "General Web"
+  },
+  {
+    "id": 90,
+    "question": "Variation #90: Which company developed JavaScript?",
+    "options": [
+      "Netscape",
+      "Microsoft",
+      "Google",
+      "Apple"
+    ],
+    "answer": "Netscape",
+    "topic": "General Web"
+  },
+  {
+    "id": 91,
+    "question": "Variation #91: What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "HyperLinks and Text Manager",
+      "Home Tool Markup Language",
+      "HyperTool Markup Logic"
+    ],
+    "answer": "HyperText Markup Language",
+    "topic": "General Web"
+  },
+  {
+    "id": 92,
+    "question": "Variation #92: What does CSS stand for?",
+    "options": [
+      "Cascading Style Sheets",
+      "Creative Style System",
+      "Computer Style Sheets",
+      "Colorful Style Sheets"
+    ],
+    "answer": "Cascading Style Sheets",
+    "topic": "General Web"
+  },
+  {
+    "id": 93,
+    "question": "Variation #93: Which tag creates a hyperlink in HTML?",
+    "options": [
+      "<a>",
+      "<link>",
+      "<href>",
+      "<url>"
+    ],
+    "answer": "<a>",
+    "topic": "General Web"
+  },
+  {
+    "id": 94,
+    "question": "Variation #94: How do you add a comment in Python?",
+    "options": [
+      "# This is a comment",
+      "// This is a comment",
+      "<!-- This is a comment -->",
+      "/* This is a comment */"
+    ],
+    "answer": "# This is a comment",
+    "topic": "General Web"
+  },
+  {
+    "id": 95,
+    "question": "Variation #95: Which company developed JavaScript?",
+    "options": [
+      "Netscape",
+      "Microsoft",
+      "Google",
+      "Apple"
+    ],
+    "answer": "Netscape",
+    "topic": "General Web"
+  },
+  {
+    "id": 96,
+    "question": "Variation #96: What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "HyperLinks and Text Manager",
+      "Home Tool Markup Language",
+      "HyperTool Markup Logic"
+    ],
+    "answer": "HyperText Markup Language",
+    "topic": "General Web"
+  },
+  {
+    "id": 97,
+    "question": "Variation #97: What does CSS stand for?",
+    "options": [
+      "Cascading Style Sheets",
+      "Creative Style System",
+      "Computer Style Sheets",
+      "Colorful Style Sheets"
+    ],
+    "answer": "Cascading Style Sheets",
+    "topic": "General Web"
+  },
+  {
+    "id": 98,
+    "question": "Variation #98: Which tag creates a hyperlink in HTML?",
+    "options": [
+      "<a>",
+      "<link>",
+      "<href>",
+      "<url>"
+    ],
+    "answer": "<a>",
+    "topic": "General Web"
+  },
+  {
+    "id": 99,
+    "question": "Variation #99: How do you add a comment in Python?",
+    "options": [
+      "# This is a comment",
+      "// This is a comment",
+      "<!-- This is a comment -->",
+      "/* This is a comment */"
+    ],
+    "answer": "# This is a comment",
+    "topic": "General Web"
+  },
+  {
+    "id": 100,
+    "question": "Variation #100: Which company developed JavaScript?",
+    "options": [
+      "Netscape",
+      "Microsoft",
+      "Google",
+      "Apple"
+    ],
+    "answer": "Netscape",
+    "topic": "General Web"
+  }
+]

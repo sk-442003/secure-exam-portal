@@ -1,0 +1,99 @@
+[
+  {
+    "roll": "STU-001",
+    "ip": "127.0.0.1",
+    "start_time": "2026-03-11 23:43:58.446058",
+    "submitted": true,
+    "score": 1,
+    "tab_switches": 0,
+    "end_time": "2026-03-11 23:44:48.950858",
+    "time_taken": 50.5048
+  },
+  {
+    "roll": "STU-003",
+    "ip": "127.0.0.1",
+    "start_time": "2026-03-11 23:25:12.768997",
+    "submitted": true,
+    "score": 2,
+    "tab_switches": 0,
+    "end_time": "2026-03-11 23:25:21.963875"
+  },
+  {
+    "roll": "admin",
+    "ip": "127.0.0.1",
+    "start_time": "2026-03-11 23:25:28.869993",
+    "submitted": false,
+    "score": 0,
+    "tab_switches": 0
+  },
+  {
+    "roll": "STU-004",
+    "ip": "127.0.0.1",
+    "start_time": "2026-03-11 23:58:24.516110",
+    "submitted": true,
+    "score": 4,
+    "tab_switches": 0,
+    "end_time": "2026-03-12 00:00:37.585524",
+    "time_taken": 133.069414
+  },
+  {
+    "roll": "STU-007",
+    "ip": "127.0.0.1",
+    "start_time": "2026-03-12 00:26:10.226051",
+    "submitted": true,
+    "score": 1,
+    "tab_switches": 0,
+    "end_time": "2026-03-12 00:26:17.852373",
+    "time_taken": 7.626322
+  },
+  {
+    "roll": "STU-002",
+    "ip": "127.0.0.1",
+    "start_time": "2026-03-12 09:05:55.751730",
+    "submitted": true,
+    "score": 2,
+    "tab_switches": 0,
+    "end_time": "2026-03-12 09:06:55.834452",
+    "time_taken": 60.082722
+  },
+  {
+    "roll": "vig",
+    "ip": "127.0.0.1",
+    "start_time": "2026-03-12 09:15:10.796812",
+    "submitted": true,
+    "score": 3,
+    "tab_switches": 0,
+    "end_time": "2026-03-12 09:16:10.694255",
+    "time_taken": 59.897443
+  },
+  {
+    "roll": "NEW-STU",
+    "ip": "127.0.0.1",
+    "start_time": "2026-03-12 09:31:33.264634",
+    "submitted": true,
+    "score": 0,
+    "tab_switches": 0,
+    "end_time": "2026-03-12 09:32:26.371328",
+    "time_taken": 53.106694
+  },
+  {
+    "roll": "STU-999",
+    "ip": "127.0.0.1",
+    "start_time": "2026-03-12 09:56:52.143485",
+    "submitted": true,
+    "score": 1,
+    "tab_switches": 0,
+    "end_time": "2026-03-12 09:57:06.525592",
+    "time_taken": 14.382107
+  },
+  {
+    "roll": "v",
+    "ip": "127.0.0.1",
+    "start_time": "2026-03-12T10:48:02.082793",
+    "submitted": true,
+    "score": 4,
+    "tab_switches": 2,
+    "end_time": "2026-03-12T10:48:45.965949",
+    "time_taken": 43.883156
+  }
+]

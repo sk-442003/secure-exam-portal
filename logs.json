@@ -1,0 +1,52 @@
+[
+  {
+    "roll": "NEW-STU",
+    "event": "Browser lost focus (Alt+Tab / Minimized)",
+    "time": "2026-03-12 09:32:26.550074"
+  },
+  {
+    "roll": "STU-999",
+    "event": "Exited fullscreen mode",
+    "time": "2026-03-12 09:56:58.989512"
+  },
+  {
+    "roll": "STU-999",
+    "event": "Attempted page exit",
+    "time": "2026-03-12 09:57:06.539614"
+  },
+  {
+    "roll": "STU-999",
+    "event": "Browser lost focus (Alt+Tab / Minimized)",
+    "time": "2026-03-12 09:57:06.606349"
+  },
+  {
+    "roll": "v",
+    "event": "ESC Key (Exited Fullscreen)",
+    "time": "2026-03-12 10:48:33.608731"
+  },
+  {
+    "roll": "v",
+    "event": "Browser lost focus (Alt+Tab / Minimized)",
+    "time": "2026-03-12 10:48:40.022888"
+  },
+  {
+    "roll": "v",
+    "event": "Browser lost focus (Alt+Tab / Minimized)",
+    "time": "2026-03-12 10:48:40.295249"
+  },
+  {
+    "roll": "v",
+    "event": "Browser lost focus (Alt+Tab / Minimized)",
+    "time": "2026-03-12 10:48:46.014163"
+  },
+  {
+    "roll": "v",
+    "event": "ESC Key (Exited Fullscreen)",
+    "time": "2026-03-12 10:48:46.041642"
+  },
+  {
+    "roll": "v",
+    "event": "Browser lost focus (Alt+Tab / Minimized)",
+    "time": "2026-03-12 10:48:46.084341"
+  }
+]
