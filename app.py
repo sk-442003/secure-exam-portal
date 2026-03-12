@@ -272,5 +272,9 @@ def leaderboard_data():
 # ---------- Run Server ----------
 if __name__ == "__main__":
     from waitress import serve
-    print(f"Starting Production Server on http://0.0.0.0:5000")
-    serve(app, host="0.0.0.0", port=5000)
+    import os
+
+    port = int(os.environ.get("PORT", 5000))  # Render provides PORT
+    print(f"Starting Production Server on port {port}")
+    
+    serve(app, host="0.0.0.0", port=port)
